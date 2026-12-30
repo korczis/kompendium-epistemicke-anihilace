@@ -45,7 +45,7 @@ historií** commitů:
 Přehled linií a postup hledání popisuje
 [`archive/README.md`](https://github.com/korczis/kompendium-epistemicke-anihilace/blob/main/archive/README.md).
 
-Odkazy na stránky, které do knihy nepatří (architektura platformy a dřívější veřejné vydání knihy),
+Odkazy na stránky, které do knihy nepatří (architektura platformy a její obecná hesla),
 vedou na původní veřejný web
 [prismatic-reality-com.github.io/prismatic-promo](https://prismatic-reality-com.github.io/prismatic-promo/).
 Odkaz na vývojářský portál byl z patiček odstraněn (rozhodnutí vlastníka, ADR 0007). Kniha už

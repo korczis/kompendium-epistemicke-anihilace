@@ -105,8 +105,8 @@ def render(entries):
         "psychonautic): složka "
         "[`archive/`](https://github.com/korczis/kompendium-epistemicke-anihilace/tree/main/archive), "
         "každá s vlastní historií.",
-        "- Web z doby platformy: "
-        "[prismatic-reality-com.github.io/prismatic-promo/kompendium](https://prismatic-reality-com.github.io/prismatic-promo/kompendium/).",
+        "- Web z doby platformy: vydání knihy na něm už není dostupné (ověřeno 2026-12-30), "
+        "proto na něj seznam neodkazuje.",
         "",
     ]
     return "\n".join(lines)

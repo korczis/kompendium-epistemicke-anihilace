@@ -10828,4 +10828,4 @@ Seznam generuje `scripts/build-references.py` ze seznamů literatury v jednotliv
 
 - Plná kniha: monorepozitář Prismatic Platform, `apps/prismatic_web/priv/content/kompendium/`, převzato i s historií (`git filter-repo`).
 - Starší linie od března 2025 (gisty, prismatic-legacy, korczis/prismatic, `docs/kompendium`, psychonautic): složka [`archive/`](https://github.com/korczis/kompendium-epistemicke-anihilace/tree/main/archive), každá s vlastní historií.
-- Web z doby platformy: [prismatic-reality-com.github.io/prismatic-promo/kompendium](https://prismatic-reality-com.github.io/prismatic-promo/kompendium/).
+- Web z doby platformy: vydání knihy na něm už není dostupné (ověřeno 2026-12-30), proto na něj seznam neodkazuje.

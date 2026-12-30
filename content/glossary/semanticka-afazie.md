@@ -152,8 +152,8 @@ otázky (konkrétní, s vizuální oporou) a zapojit odborníka.
   u netypických obrazů.
 - [Reality Testing](@/glossary/reality-testing.md) – funkce nepřímo zasažená ztrátou pojmů.
 - [Undue Influence](@/glossary/undue-influence.md) – zneužití snížené způsobilosti.
-- [Amygdala](https://prismatic-reality-com.github.io/prismatic-promo/glossary/amygdala/) –
-  podkorová struktura s překrývající se degenerací v pozdní svPPA (heslo platformy).
+- Amygdala – podkorová struktura s překrývající se degenerací v pozdní svPPA (bez vlastního
+  hesla).
 
 **Kniha**
 
